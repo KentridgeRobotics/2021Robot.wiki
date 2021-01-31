@@ -38,4 +38,8 @@ Use `θ = arctan(2h/d)` instead so that you can use `Math.atan()` to calculate t
 
 **February 6 - Add new shooter hood command to adjust hood angle based on distance reported by Limelight**
 
+Assigned to Travis, no information about this task yet
+
 **February 13 - Find and delete unused and unfinished commands and command groups**
+
+Not sure who will do this one, maybe do it together?
