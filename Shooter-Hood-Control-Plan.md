@@ -14,13 +14,14 @@ The reason the formula is divided by 2 is because the target is halfway of the t
 After some additional calculations, we figured out the formula for the angle given a distance using a System of equations.
 ![Substitute and simplify](https://media.discordapp.net/attachments/793228892369322049/805298819242655794/unknown.png)
 
-The final formula is: `y = arccot(d/2h)` (h is the height defined in meters, we can get the height with `Constants.targetHeight - Constants.cameraHeight`
+The final formula is: `y = arccot(d/2h)` (h is the height defined in meters, we can get the height in Inches with `Constants.targetHeight - Constants.cameraHeight`
 
 TODO: Verify this formula is correct with mentors
 
 February 6 - Add method to adjust shooter hood angle based on distance
 
 TODO: Implement method to calculate the hood angle using the distance reported by the Limelight. Assigned to Luke.
+The method should use the formula calculated previously (making sure the Height is converted to meters) to get the angle, and set the hood angle after.
 
 February 6 - Add new shooter hood command to adjust hood angle based on distance reported by Limelight
 
