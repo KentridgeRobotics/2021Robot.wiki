@@ -18,7 +18,7 @@ After some additional calculations, we figured out the formula for the angle giv
 
 ![Substitute and simplify](https://media.discordapp.net/attachments/793228892369322049/805298819242655794/unknown.png)
 
-The final formula we got as a subgroup: `y = arccot(d/2h)` (h is the height defined in meters, we can get the height in Inches with `Constants.targetHeight - Constants.cameraHeight`
+The final formula we got as a subgroup: `θ = arccot(d/2h)` (h is the height defined in meters, we can get the height in Inches with `Constants.targetHeight - Constants.cameraHeight`
 
 TODO: Verify this formula is correct with mentors
 
@@ -28,7 +28,11 @@ TODO: Implement method to calculate the hood angle using the distance reported b
 
 The method should use the formula calculated previously (making sure the Height is converted to meters) to get the angle, and set the hood angle after.
 
-Use `y = arctan(2h/d)` instead so that you can use `Math.atan()` to calculate the value. Make sure that the angle is in radians since Java uses radians in their trigonometric methods.
+Use `θ = arctan(2h/d)` instead so that you can use `Math.atan()` to calculate the value. Make sure that the angle is in radians since Java uses radians in their trigonometric methods.
+
+I tested this method on a PhET simulator (without using the half distance)
+
+![](https://media.discordapp.net/attachments/800915097689128985/805239136339755078/unknown.png)
 
 February 6 - Add new shooter hood command to adjust hood angle based on distance reported by Limelight
 
