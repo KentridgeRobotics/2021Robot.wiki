@@ -1,4 +1,4 @@
-**February 1 - For four different distances, what ball angle/speed can hit the target?**
+**January 30 - For four different distances, what ball angle/speed can hit the target?**
 
 Projectile trajectory
 
@@ -28,7 +28,7 @@ We also talked with the Shooter speed team about these formulas.
 
 TODO: Verify this formula is correct with mentors
 
-February 6 - Add method to adjust shooter hood angle based on distance
+**February 6 - Add method to adjust shooter hood angle based on distance**
 
 TODO: Implement method to calculate the hood angle using the distance reported by the Limelight. Assigned to Luke.
 
@@ -36,6 +36,6 @@ The method should use the formula calculated previously (making sure the Height 
 
 Use `θ = arctan(2h/d)` instead so that you can use `Math.atan()` to calculate the value. Make sure that the angle is in radians since Java uses radians in their trigonometric methods.
 
-February 6 - Add new shooter hood command to adjust hood angle based on distance reported by Limelight
+**February 6 - Add new shooter hood command to adjust hood angle based on distance reported by Limelight**
 
-February 13 - Find and delete unused and unfinished commands and command groups
+**February 13 - Find and delete unused and unfinished commands and command groups**
