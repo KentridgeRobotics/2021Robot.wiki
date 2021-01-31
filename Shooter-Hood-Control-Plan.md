@@ -1,14 +1,21 @@
 **February 1 - For four different distances, what ball angle/speed can hit the target?**
+
 Projectile trajectory
 ![Drawing of the projectile's trajectory](https://media.discordapp.net/attachments/793228892369322049/805298106244530206/unknown.png)
+
 Formula #1
 ![Formula for finding maximum height from angle/speed](https://media.discordapp.net/attachments/793228892369322049/805298184456372234/unknown.png)
+
 Formula #2 (credit to Jason)
 ![Formula for finding displacement from angle/speed](https://media.discordapp.net/attachments/793228892369322049/805298375192084500/unknown.png)
+
 The reason the formula is divided by 2 is because the target is halfway of the total distance the ball would travel in this formula.
+
 After some additional calculations, we figured out the formula for the angle given a distance using a System of equations.
 ![Substitute and simplify](https://media.discordapp.net/attachments/793228892369322049/805298819242655794/unknown.png)
+
 The final formula is: `y = arccot(d/2h)` (h is the height defined in meters, we can get the height with `Constants.targetHeight - Constants.cameraHeight`
+
 TODO: Verify this formula is correct with mentors
 
 February 6 - Add method to adjust shooter hood angle based on distance
