@@ -28,6 +28,8 @@ TODO: Implement method to calculate the hood angle using the distance reported b
 
 The method should use the formula calculated previously (making sure the Height is converted to meters) to get the angle, and set the hood angle after.
 
+Use `y = arctan(2h/d)` instead so that you can use `Math.atan()` to calculate the value. Make sure that the angle is in radians since Java uses radians in their trigonometric methods.
+
 February 6 - Add new shooter hood command to adjust hood angle based on distance reported by Limelight
 
 February 13 - Find and delete unused and unfinished commands and command groups
