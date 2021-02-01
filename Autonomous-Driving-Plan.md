@@ -5,13 +5,13 @@
 - For the Galactic Search Challenge commands, add `ChomperCalibrateCommand`, `ChomperPIDCommand`, and `ChomperIntakeCommand` to pick up the balls
 
 ### Trajectory Generation - Nick
-- Add a simulated drivetrain model to `DriveSubsystem` using `DifferentialDriveTrainSim`
-- In `Constants.java`, add constants for the physical measurements of the robot and pass them into the constructor for `DifferentialDriveTrainSim`
-- Add simulated hardware into `DriveSubsystem` such as `EncoderSim` and maybe `AnalogGyroSim`
-- Add code to update the simulated sensor readings
-- Update the robot's pose and odometry in a regular `periodic()` method. This includes adding a `Field2D` object
-- Use Pathweaver to generate trajectories for the Galactic Search and AutoNav challenges
-- Add the Pathweaver JSON files to the simulation
+- Add a simulated drivetrain model to `DriveSubsystem` using `DifferentialDriveTrainSim` -Feb 6
+- In `Constants.java`, add constants for the physical measurements of the robot and pass them into the constructor for `DifferentialDriveTrainSim` -Feb 6
+- Add simulated hardware into `DriveSubsystem` such as `EncoderSim` and maybe `AnalogGyroSim` -Feb 6
+- Add code to update the simulated sensor readings -Feb 13
+- Update the robot's pose and odometry in a regular `periodic()` method. This includes adding a `Field2D` object -Feb 13
+- Use Pathweaver to generate trajectories for the Galactic Search and AutoNav challenges -Feb 17
+- Add the Pathweaver JSON files to the simulation -Feb 17
 
 More documentation about trajectories [here](https://docs.wpilib.org/en/stable/docs/software/examples-tutorials/trajectory-tutorial/trajectory-tutorial-overview.html).
 Could possibly look into [this simulation](https://www.chiefdelphi.com/t/infinite-recharge-at-home-autonav-challenges-using-wpilibs-drive-simulator/390485) as well
