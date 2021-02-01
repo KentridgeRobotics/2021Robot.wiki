@@ -1,7 +1,7 @@
 January 30: Talk with the limelight and hood angle teams and figure out the math for the velocity.
             Assigned: Adrienne, Rumela, Reasha
 
-January 6: Write a tentative method in ShooterSubsystem for the math to calculate the velocity.
+February 6: Write a tentative method in ShooterSubsystem for the math to calculate the velocity.
             Assigned: Adrienne, Rumela, Reasha
 
 January 31: Ask coaches on translating rpm into velocity. Ask Nick how to write a program to get the motor for the flywheel moving to test the relationship between the flywheel and motor. Reach out to Coach Smith, or Ben, or Thomas to ask if they'll be able to help record the number of rotations per second and see how fast the dot on the flywheel is going.
