@@ -5,7 +5,7 @@
 - For the Galactic Search Challenge commands, add `ChomperCalibrateCommand`, `ChomperPIDCommand`, and `ChomperIntakeCommand` to pick up the balls
 
 ### Trajectory Generation - Nick
-- Add a simulated drivetrain model to `DriveSubsystem` using `DifferentialDriveTrainSim` -Feb 6
+- Add a simulated drivetrain model to `DriveSubsystem` using `DifferentialDrivetrainSim` -Feb 6
 - In `Constants.java`, add constants for the physical measurements of the robot and pass them into the constructor for `DifferentialDriveTrainSim` -Feb 6
 - Add simulated hardware into `DriveSubsystem` such as `EncoderSim` and maybe `AnalogGyroSim` -Feb 6
 - Add code to update the simulated sensor readings -Feb 7
