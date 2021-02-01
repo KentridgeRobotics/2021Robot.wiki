@@ -6,7 +6,7 @@
 
 ### Trajectory Generation - Nick
 - Add a simulated drivetrain model to `DriveSubsystem` using `DifferentialDrivetrainSim` -Feb 6
-- In `Constants.java`, add constants for the physical measurements of the robot and pass them into the constructor for `DifferentialDriveTrainSim` -Feb 6
+- In `Constants.java`, add constants for the physical measurements of the robot and pass them into the constructor for `DifferentialDrivetrainSim` -Feb 6
 - Add simulated hardware into `DriveSubsystem` such as `EncoderSim` and maybe `AnalogGyroSim` -Feb 6
 - Add code to update the simulated sensor readings -Feb 7
 - Update the robot's pose and odometry in a regular `periodic()` method. This includes adding a `Field2D` object -Feb 10
