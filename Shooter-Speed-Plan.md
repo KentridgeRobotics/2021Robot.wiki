@@ -8,7 +8,7 @@ January 31: Ask coaches on translating rpm into velocity. Ask Nick how to write 
             Assigned: Adrienne
 
 February 1: find out where to put mathematical formula of velocity in ShooterSubsystem. Ask coaches.
-            Assigned: Adrienne, Rumela, Reasa
+            Assigned: Adrienne, Rumela, Reasha
 
 
 February 13: Add shooter command that reads LimeLight distance to call ShooterSubsystem method to set speed based on distance. Need to talk with Limelight team to get more information. 
