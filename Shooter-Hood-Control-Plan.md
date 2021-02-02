@@ -38,6 +38,8 @@ Use `θ = arctan(2h/d)` instead so that you can use `Math.atan()` to calculate t
 
 Luke has completed this method. We are far ahead of schedule. We are hoping to get the command programmed and verified by mentors on Wednesday.
 
+![Luke's method. Gets the current limelight reported distance and returns a double angle (IN DEGREES)](https://media.discordapp.net/attachments/800915097689128985/806003961525567538/unknown.png)
+
 **February 3 - Add new shooter hood command to adjust hood angle based on distance reported by Limelight**
 
 Assigned to Travis. This command will automatically adjust the hood angle using the angle that Luke's method calculates. It will utilize the methods in the Limelight Subsystem to complete this.
