@@ -40,10 +40,15 @@ Luke has completed this method. We are far ahead of schedule. We are hoping to g
 
 ![Luke's method. Gets the current limelight reported distance and returns a double angle (IN DEGREES)](https://media.discordapp.net/attachments/800915097689128985/806003961525567538/unknown.png)
 
-**February 3 - Add new shooter hood command to adjust hood angle based on distance reported by Limelight**
+**March 6/13 - Shooter Hood In-Person Tests**
 
-Assigned to Travis. This command will automatically adjust the hood angle using the angle that Luke's method calculates. It will utilize the methods in the Limelight Subsystem to complete this.
+Assigned to Travis/Tony. We learned how to turn on the robot, deploy our code. The robot wasn't working properly, so we rescheduled another test the following Saturday. Since the Limelight wasn't giving output, we tested a fixed distance/angle and the hood auto command was able to adjust to it.
 
-**February 6 - Find and delete unused and unfinished commands and command groups**
+**March 22 - Finishing the angle by zone command**
+Add linear interpolation
 
-Not sure who will do this one, maybe do it together?
+**March 24 - Work with speed to have their command ready for testing**
+Add merged changes to our code
+
+**March 27 - Shooter Hood/Speed final test?**
+Testing if the ball can make the shot from a variety of distances using the zone-based selection or calculation methods.
